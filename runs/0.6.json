@@ -1,0 +1,701 @@
+{
+  "meta": {
+    "model": "mlx-community/Qwen3-0.6B-4bit",
+    "revision": "73e3e38d981303bc594367cd910ea6eb48349da8",
+    "data_sha256": "1468a5d17b33c46d34ef78ca3247b861459790e32a6db2323e42c661d211782e",
+    "code_sha256": "98d45d4458abeb0db8924e20bcac8a80adc713171487af30548ae26728fe4dea",
+    "turns": 3,
+    "tokens": 48,
+    "temperature": 0,
+    "started": "2026-12-23T11:46:28.162845+00:00",
+    "backend": "mlx-lm 0.32.2",
+    "thinking": false
+  },
+  "records": [
+    {
+      "id": "2026-11-25",
+      "attempts": [
+        {
+          "raw": "46",
+          "seconds": 0.105,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "46",
+          "seconds": 0.072,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "46",
+          "seconds": 0.073,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26",
+      "attempts": [
+        {
+          "raw": "12",
+          "seconds": 0.061,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "12",
+          "seconds": 0.072,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "12",
+          "seconds": 0.072,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27",
+      "attempts": [
+        {
+          "raw": "The answer is: 5",
+          "seconds": 0.081,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 5",
+          "seconds": 0.092,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "5",
+          "seconds": 0.068,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28",
+      "attempts": [
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.08,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.091,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "6",
+          "seconds": 0.066,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29",
+      "attempts": [
+        {
+          "raw": "The answer is: 345",
+          "seconds": 0.09,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "345",
+          "seconds": 0.079,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "345",
+          "seconds": 0.08,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30",
+      "attempts": [
+        {
+          "raw": "4",
+          "seconds": 0.055,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 4",
+          "seconds": 0.091,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "4",
+          "seconds": 0.066,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01",
+      "attempts": [
+        {
+          "raw": "9",
+          "seconds": 0.056,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 9",
+          "seconds": 0.09,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "9",
+          "seconds": 0.068,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02",
+      "attempts": [
+        {
+          "raw": "5",
+          "seconds": 0.056,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "5",
+          "seconds": 0.066,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "5",
+          "seconds": 0.066,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03",
+      "attempts": [
+        {
+          "raw": "The answer is: 3, 2, 3, 4.",
+          "seconds": 0.141,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "3 2 3 4",
+          "seconds": 0.112,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "3 2 3 4",
+          "seconds": 0.114,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04",
+      "attempts": [
+        {
+          "raw": "7",
+          "seconds": 0.056,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "7",
+          "seconds": 0.067,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "7",
+          "seconds": 0.068,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05",
+      "attempts": [
+        {
+          "raw": "4",
+          "seconds": 0.056,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 4",
+          "seconds": 0.092,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "4",
+          "seconds": 0.068,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06",
+      "attempts": [
+        {
+          "raw": "The answer is: 5",
+          "seconds": 0.08,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "5",
+          "seconds": 0.066,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "5",
+          "seconds": 0.066,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07",
+      "attempts": [
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.081,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.091,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "6",
+          "seconds": 0.069,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08",
+      "attempts": [
+        {
+          "raw": "The answer is: 8",
+          "seconds": 0.08,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "8",
+          "seconds": 0.067,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "8",
+          "seconds": 0.067,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09",
+      "attempts": [
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.081,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.091,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "6",
+          "seconds": 0.069,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10",
+      "attempts": [
+        {
+          "raw": "6",
+          "seconds": 0.055,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.09,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "6",
+          "seconds": 0.068,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11",
+      "attempts": [
+        {
+          "raw": "10",
+          "seconds": 0.061,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "10",
+          "seconds": 0.072,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "10",
+          "seconds": 0.073,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12",
+      "attempts": [
+        {
+          "raw": "The answer is: 9",
+          "seconds": 0.082,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 9",
+          "seconds": 0.091,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "9",
+          "seconds": 0.068,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13",
+      "attempts": [
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.078,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.091,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "6",
+          "seconds": 0.067,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14",
+      "attempts": [
+        {
+          "raw": "The answer is: 3",
+          "seconds": 0.08,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 3",
+          "seconds": 0.091,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "3",
+          "seconds": 0.066,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15",
+      "attempts": [
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.078,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.094,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.093,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16",
+      "attempts": [
+        {
+          "raw": "The answer is: 6",
+          "seconds": 0.081,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "6",
+          "seconds": 0.068,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "6",
+          "seconds": 0.068,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17",
+      "attempts": [
+        {
+          "raw": "5",
+          "seconds": 0.055,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "5",
+          "seconds": 0.066,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "5",
+          "seconds": 0.066,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18",
+      "attempts": [
+        {
+          "raw": "The answer is: 7",
+          "seconds": 0.081,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "7",
+          "seconds": 0.067,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "7",
+          "seconds": 0.068,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19",
+      "attempts": [
+        {
+          "raw": "The answer is: **3**",
+          "seconds": 0.086,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "3",
+          "seconds": 0.066,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "3",
+          "seconds": 0.067,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20",
+      "attempts": [
+        {
+          "raw": "6",
+          "seconds": 0.056,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "6",
+          "seconds": 0.067,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "6",
+          "seconds": 0.067,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21",
+      "attempts": [
+        {
+          "raw": "7",
+          "seconds": 0.057,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "7",
+          "seconds": 0.066,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "7",
+          "seconds": 0.067,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22",
+      "attempts": [
+        {
+          "raw": "The answer is: 5",
+          "seconds": 0.081,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "5",
+          "seconds": 0.066,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "5",
+          "seconds": 0.069,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "cumulative": [
+      {
+        "count": 0,
+        "total": 28,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.1206433047658398
+        ]
+      },
+      {
+        "count": 0,
+        "total": 28,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.1206433047658398
+        ]
+      },
+      {
+        "count": 0,
+        "total": 28,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.1206433047658398
+        ]
+      }
+    ],
+    "first_length": {
+      "count": 0,
+      "total": 28,
+      "rate": 0.0,
+      "ci95": [
+        0,
+        0.1206433047658398
+      ]
+    },
+    "calls": 84
+  }
+}

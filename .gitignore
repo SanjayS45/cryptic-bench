@@ -1,0 +1,9 @@
+archive.json
+__pycache__/
+*.partial
+.env*
+.venv/
+.DS_Store
+*.safetensors
+local*/
+verified.js

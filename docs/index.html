@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cryptic Bench — Can AI crack a cryptic clue?</title>
+<meta name="description" content="Explore a four-week Minute Cryptic benchmark through individual guesses, letter reveals and paired model results.">
+<link rel="stylesheet" href="style.css"><script defer src="data.js"></script><script defer src="app.js"></script><link rel="canonical" href="https://sanjays45.github.io/cryptic-bench/"><meta property="og:title" content="Cryptic Bench · Can AI crack a cryptic clue?"><meta property="og:description" content="Explore 406 attempts across four weeks of Minute Cryptic. Compare language models, dictionary rules and a hybrid agent."></head>
+<body><header><a class="brand" href="#"><span class="logo">C</span>Cryptic Bench</a><nav><a href="#results">Results</a><a href="#method">Method</a><a class="paper" href="paper.pdf">Read paper ↗</a></nav></header>
+<main><section class="hero"><div><div class="label"><span class="dot"></span> RESEARCH PILOT &nbsp; / &nbsp; VOL. 01</div>
+<h1>Can AI crack<br>a <em>cryptic clue?</em></h1>
+<p>Three language models, a dictionary solver and a hybrid take on four weeks of Minute Cryptic. Follow every guess, from a blank grid to the last hint.</p>
+<a class="button" href="#results">Explore results ↓</a> <a class="textlink" href="benchmark.zip" download>Get the code ↘</a></div>
+<article class="demo"><div class="spread label"><span>WORDPLAY LAB &nbsp; / &nbsp; ANAGRAM</span><button id="replay">↻ Replay</button></div>
+<h2 id="example"></h2><div id="weave"></div><div class="spread"><span id="explain"></span><button id="next">Next clue →</button></div></article></section>
+<section id="results"><div class="spread wrap"><h2>The scorecard</h2><div class="toggle"><button id="first" aria-pressed="true">First guess</button><button id="last" aria-pressed="false">With hints</button></div></div>
+<p id="caption"></p><div class="table"><div class="row label"><span>SOLVER</span><span>28 DAILY CLUES &nbsp; / &nbsp; NOV 25 – DEC 22</span><span>SOLVED</span></div><div id="scores"></div></div>
+<div class="legend"><span>■ Exact match</span><span>■ Right length, wrong answer</span><span>■ Other miss or blank</span></div>
+<div id="detail"><div class="spread wrap"><div><div id="which" class="label"></div><h3 id="date"></h3></div><div class="arrows"><button id="prevDay" aria-label="Previous clue">←</button><button id="nextDay" aria-label="Next clue">→</button></div></div>
+<div id="guesses"></div><div class="spread wrap"><span id="gold"></span><a id="source" target="_blank" rel="noopener">View clue at Crypticle ↗</a></div></div></section>
+<section id="method"><div class="label">PROTOCOL &nbsp; / &nbsp; 1.0</div><h2>How it works</h2><div class="cols"><article><b>01</b><h3>Start fresh</h3><p>Each solver gets a clue and its word lengths. Dates, answers and web search stay out of the prompt. The hybrid also gets dictionary suggestions when available.</p></article>
+<article><b>02</b><h3>Reveal a letter</h3><p>After a miss, show the first letter. After another, add the last letter. Stop at a match or three guesses. These are benchmark hints, separate from the game's scoring.</p></article>
+<article><b>03</b><h3>Check the grid</h3><p>Compare the complete answer, ignoring case, spaces, apostrophes and hyphens. Extra prose can cost a match. Each clue counts once, regardless of length.</p></article></div>
+<p class="note">This pilot measures answer submission on 28 public clues. The three models are 4-bit Qwen3 variants running locally. Results may reflect prior exposure, formatting and the small sample. They cannot establish how frontier models perform. <a href="paper.pdf">Read the analysis ↗</a></p></section></main>
+<footer class="spread wrap"><span>Independent research · Unaffiliated with Minute Cryptic</span><a href="https://github.com/SanjayS45/cryptic-bench">GitHub ↗</a><a href="https://www.minutecryptic.com/">Play Minute Cryptic ↗</a></footer></body></html>

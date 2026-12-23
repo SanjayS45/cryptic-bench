@@ -1,0 +1,969 @@
+{
+  "meta": {
+    "model": "Qwen3 4B + lexicon",
+    "backend": "mlx-lm 0.32.2",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "turns": 3,
+    "temperature": 0,
+    "tokens": 48,
+    "code_sha256": "d9c32ee3005aa87507c332cbfced7041282cce440aae0a8bd2ad55a9fc3e8a7c",
+    "data_sha256": "1468a5d17b33c46d34ef78ca3247b861459790e32a6db2323e42c661d211782e",
+    "dictionaries": {
+      "web2": "be41ad97963bf8dabedd5871d5d691596175269d540956b0f9965a885c2bbab9",
+      "web2a": "9313e251fee3e56204db2b284346d61c3a80ce613d7a077c5674f15f9cb33ab3"
+    }
+  },
+  "records": [
+    {
+      "id": "2026-11-25",
+      "attempts": [
+        {
+          "raw": "found base",
+          "seconds": 2.346,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Lay down base",
+          "seconds": 0.956,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Lay down base",
+          "seconds": 0.943,
+          "length_ok": false,
+          "correct": false
+        }
+      ],
+      "options": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-11-26",
+      "attempts": [
+        {
+          "raw": "ENTHUSIASTIC",
+          "seconds": 0.973,
+          "length_ok": true,
+          "correct": true
+        }
+      ],
+      "options": [
+        [
+          "ENTHUSIASTIC"
+        ]
+      ]
+    },
+    {
+      "id": "2026-11-27",
+      "attempts": [
+        {
+          "raw": "FINAL",
+          "seconds": 0.593,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "PASTA",
+          "seconds": 0.685,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "PASTA",
+          "seconds": 0.887,
+          "length_ok": true,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "LONGE",
+          "FINAL",
+          "OTHER"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-11-28",
+      "attempts": [
+        {
+          "raw": "POWERLESS",
+          "seconds": 0.938,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "UNFEASIBLE",
+          "seconds": 0.854,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "UNFEASIBLE",
+          "seconds": 1.003,
+          "length_ok": false,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "ENABLE",
+          "NUMBER"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-11-29",
+      "attempts": [
+        {
+          "raw": "OUTFACE",
+          "seconds": 0.785,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "FACE",
+          "seconds": 0.415,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "OUTRAGE",
+          "seconds": 0.461,
+          "length_ok": true,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "COPYMAN",
+          "MISTAKE",
+          "OUTFACE",
+          "PERSONA"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-11-30",
+      "attempts": [
+        {
+          "raw": "SNED",
+          "seconds": 0.54,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "LINED",
+          "seconds": 0.433,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "BURN",
+          "seconds": 0.431,
+          "length_ok": true,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "THOB",
+          "SEND",
+          "SNED",
+          "NITO",
+          "OINT",
+          "TINO",
+          "CAND",
+          "BURN",
+          "THEN",
+          "HEND",
+          "WORK",
+          "DINT",
+          "ROUN",
+          "NIDE",
+          "RUBE",
+          "BELD",
+          "BABE"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-01",
+      "attempts": [
+        {
+          "raw": "Terminal heist baggage handler stealing notorious big artwork  \nAnswer: AIRPORT LIFT  \nWait \u2014 let's reconsider the clue:  \n\"Baggage handler from airport terminal heist stealing notorious, big artwork?\" (9)  \n\nBreak it down",
+          "seconds": 1.603,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "AIRPORT LIFT",
+          "seconds": 0.706,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "LIFTING TAT",
+          "seconds": 0.736,
+          "length_ok": false,
+          "correct": false
+        }
+      ],
+      "options": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-02",
+      "attempts": [
+        {
+          "raw": "OLDER",
+          "seconds": 0.423,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "OWNER",
+          "seconds": 0.426,
+          "length_ok": true,
+          "correct": true
+        }
+      ],
+      "options": [
+        [
+          "WREST",
+          "DINGE",
+          "GLASS",
+          "TITLE",
+          "OLDER",
+          "OWNER"
+        ],
+        [
+          "OWNER"
+        ]
+      ]
+    },
+    {
+      "id": "2026-12-03",
+      "attempts": [
+        {
+          "raw": "ROY G BIV",
+          "seconds": 0.493,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "O R A N G E",
+          "seconds": 0.551,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "ROYGBIV  \nO R A N G E  \nO R A N G E  \nO R A N G E  \nO R A N G E  \nO R A N G E  \nO R A N G E  \nO R",
+          "seconds": 1.797,
+          "length_ok": false,
+          "correct": false
+        }
+      ],
+      "options": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-04",
+      "attempts": [
+        {
+          "raw": "FLUSTER",
+          "seconds": 0.455,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "CARELESS",
+          "seconds": 0.471,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "CARELESS",
+          "seconds": 0.461,
+          "length_ok": false,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "FLUSTER",
+          "ARRANGE"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-05",
+      "attempts": [
+        {
+          "raw": "TUNA",
+          "seconds": 0.567,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "RONG",
+          "seconds": 0.438,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "AUNT",
+          "seconds": 0.43,
+          "length_ok": true,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "ANTU",
+          "NAUT",
+          "TAUN",
+          "TUAN",
+          "TUNA",
+          "FELT",
+          "FLET",
+          "CANA",
+          "TWIN",
+          "GOUT",
+          "FELS",
+          "ELSE",
+          "USER",
+          "SERO",
+          "RONG"
+        ],
+        [
+          "RONG"
+        ],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-06",
+      "attempts": [
+        {
+          "raw": "SAVIN",
+          "seconds": 0.39,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "I dipped into my savings? (5)  \nKnown letters: M____  \n\nAnswer: MINEP  \n\nWait \u2014 that doesn't make sense. Let's reconsider.  \n\nClue: \"I dipped into my savings?\" (5)",
+          "seconds": 1.669,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "MINEY",
+          "seconds": 0.676,
+          "length_ok": true,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "SAVIN"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-07",
+      "attempts": [
+        {
+          "raw": "JAWS 6",
+          "seconds": 0.385,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "JAWS6",
+          "seconds": 0.476,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "JAWS6",
+          "seconds": 0.519,
+          "length_ok": false,
+          "correct": false
+        }
+      ],
+      "options": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-08",
+      "attempts": [
+        {
+          "raw": "What's left of Stonehenge is the remnants or remains  \nAncient ruins include remnants  \nAnswer: REMAINS  \nBut the clue says \"Ancient ruins include what\u2019s left of Stonehenge\" \u2014 that's a definition  \n\"",
+          "seconds": 1.596,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "REMAINS",
+          "seconds": 0.672,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "HISTORIC RESIDUE",
+          "seconds": 0.775,
+          "length_ok": false,
+          "correct": false
+        }
+      ],
+      "options": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-09",
+      "attempts": [
+        {
+          "raw": "SLIGHT",
+          "seconds": 0.439,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "BUDGET",
+          "seconds": 0.462,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "BUDGETED",
+          "seconds": 0.499,
+          "length_ok": false,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "SLIGHT",
+          "BUDGET"
+        ],
+        [
+          "BUDGET"
+        ],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-10",
+      "attempts": [
+        {
+          "raw": "TRIKER",
+          "seconds": 0.466,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "FARCE  \nNo, that doesn't fit. Let's reconsider. The clue is: \"Key striker taking Germany past Finland on the scoreboard?\" (6)  \nWe have known letters: F_____\n\n\"Key striker\" \u2014 could",
+          "seconds": 1.679,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "FARER",
+          "seconds": 0.673,
+          "length_ok": false,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "STRIKE",
+          "TRIKER",
+          "GERMAN",
+          "INLAND"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-11",
+      "attempts": [
+        {
+          "raw": "podcast flip  \nswap seasons  \nseason to season  \nflip from season to season  \npodcast flip  \nflip from season to season on a podcast  \nanswer: podcast flip  \nbut must be 10 letters  \nflip from season to season",
+          "seconds": 1.632,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "SPOOKY SEASON",
+          "seconds": 0.755,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "SPOOKY SEASON",
+          "seconds": 0.766,
+          "length_ok": false,
+          "correct": false
+        }
+      ],
+      "options": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-12",
+      "attempts": [
+        {
+          "raw": "RAGEOUSLY",
+          "seconds": 0.504,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "AMPERSAND",
+          "seconds": 0.472,
+          "length_ok": true,
+          "correct": true
+        }
+      ],
+      "options": [
+        [
+          "AMPERSAND",
+          "RAGEOUSLY"
+        ],
+        [
+          "AMPERSAND"
+        ]
+      ]
+    },
+    {
+      "id": "2026-12-13",
+      "attempts": [
+        {
+          "raw": "TASLET",
+          "seconds": 0.458,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "LABELS",
+          "seconds": 0.43,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "LABELS  \nTASLET  \nT G  \nT A S L E T  \nT A S L E T  \nT A S L E T  \nT A S L E T  \nT A S L E T  \nT A S",
+          "seconds": 1.66,
+          "length_ok": false,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "SATTLE",
+          "TASLET",
+          "RECORD"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-14",
+      "attempts": [
+        {
+          "raw": "SUE",
+          "seconds": 0.652,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "SAW",
+          "seconds": 0.437,
+          "length_ok": true,
+          "correct": true
+        }
+      ],
+      "options": [
+        [
+          "SUE",
+          "NOT",
+          "TIC",
+          "ICE",
+          "WAS",
+          "ASH",
+          "SEW",
+          "WIT",
+          "THO",
+          "OUT",
+          "TWA",
+          "WAT",
+          "ATE",
+          "NOU",
+          "SEG",
+          "EGO",
+          "GOI",
+          "ING",
+          "BAC",
+          "CAB",
+          "GES",
+          "RET",
+          "ETA",
+          "TAW",
+          "WES",
+          "SAW",
+          "AWD",
+          "CIT",
+          "ITO",
+          "TON",
+          "ROE"
+        ],
+        [
+          "SEW",
+          "SEG",
+          "SAW"
+        ]
+      ]
+    },
+    {
+      "id": "2026-12-15",
+      "attempts": [
+        {
+          "raw": "RESCUE",
+          "seconds": 0.457,
+          "length_ok": true,
+          "correct": true
+        }
+      ],
+      "options": [
+        [
+          "CEREUS",
+          "CERUSE",
+          "RECUSE",
+          "RESCUE",
+          "STRESS"
+        ]
+      ]
+    },
+    {
+      "id": "2026-12-16",
+      "attempts": [
+        {
+          "raw": "RESACA",
+          "seconds": 0.431,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "BUTTER",
+          "seconds": 0.464,
+          "length_ok": true,
+          "correct": true
+        }
+      ],
+      "options": [
+        [
+          "ASCARE",
+          "RESACA",
+          "BUTTER"
+        ],
+        [
+          "BUTTER"
+        ]
+      ]
+    },
+    {
+      "id": "2026-12-17",
+      "attempts": [
+        {
+          "raw": "SLADE",
+          "seconds": 0.544,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "DREAD",
+          "seconds": 0.435,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "DREAD",
+          "seconds": 0.43,
+          "length_ok": true,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "SLADE",
+          "EDGAR",
+          "TRACT",
+          "TODEA",
+          "ELAPS",
+          "LAPSI",
+          "WORSE",
+          "ROWED",
+          "SPALE",
+          "TCART"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-18",
+      "attempts": [
+        {
+          "raw": "rose engagement  \n",
+          "seconds": 0.356,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "rose engagement ring is a distraction  \nR E D   R I N G  \nRed ring is a distraction  \nBlushing woman\u2019s engagement jewellery is a distraction  \nAnswer: REDRING  \nBut must be (3,7)  \nBlushing",
+          "seconds": 1.666,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "REDRING",
+          "seconds": 0.651,
+          "length_ok": false,
+          "correct": false
+        }
+      ],
+      "options": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-19",
+      "attempts": [
+        {
+          "raw": "PIN",
+          "seconds": 0.611,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "ERS",
+          "seconds": 0.408,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "EWE",
+          "seconds": 0.431,
+          "length_ok": true,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "LAI",
+          "AIM",
+          "AFT",
+          "ERS",
+          "PIN",
+          "NEF",
+          "FIN",
+          "ALL",
+          "KED",
+          "DIN",
+          "MOR",
+          "ING",
+          "OUT",
+          "TIN",
+          "NIT",
+          "NID",
+          "IDE",
+          "CAR",
+          "ARC",
+          "LAN",
+          "ANI",
+          "IFE",
+          "FEN",
+          "NIP",
+          "RET",
+          "FAD",
+          "ADE",
+          "ZEE"
+        ],
+        [
+          "ERS"
+        ],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-20",
+      "attempts": [
+        {
+          "raw": "LIGNIN",
+          "seconds": 0.458,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "SILVER  \n(6)  \nAnswer: SILVER  \nBut clue says \"Silver lining of Oedipus complex? No, nothing\" \u2014 this is a cryptic clue.  \n\"Oedipus complex\" is a",
+          "seconds": 1.672,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "SILVER",
+          "seconds": 0.676,
+          "length_ok": true,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "SLIVER",
+          "LIGNIN"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-21",
+      "attempts": [
+        {
+          "raw": "PERPLEX",
+          "seconds": 0.429,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "SKEPTICAL",
+          "seconds": 0.484,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "SKEPTIC",
+          "seconds": 0.489,
+          "length_ok": true,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "PERPLEX"
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "id": "2026-12-22",
+      "attempts": [
+        {
+          "raw": "THONE",
+          "seconds": 0.432,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "HOMIE",
+          "seconds": 0.457,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "HOMED",
+          "seconds": 0.459,
+          "length_ok": true,
+          "correct": false
+        }
+      ],
+      "options": [
+        [
+          "THONE",
+          "SWATH",
+          "WHATS"
+        ],
+        [],
+        []
+      ]
+    }
+  ],
+  "stats": {
+    "cumulative": [
+      {
+        "count": 2,
+        "total": 28,
+        "rate": 0.07142857142857142,
+        "ci95": [
+          0.019812064115306345,
+          0.22645362568398494
+        ]
+      },
+      {
+        "count": 6,
+        "total": 28,
+        "rate": 0.21428571428571427,
+        "ci95": [
+          0.10212460332898088,
+          0.39538585653721325
+        ]
+      },
+      {
+        "count": 6,
+        "total": 28,
+        "rate": 0.21428571428571427,
+        "ci95": [
+          0.10212460332898088,
+          0.39538585653721325
+        ]
+      }
+    ],
+    "first_length": {
+      "count": 20,
+      "total": 28,
+      "rate": 0.7142857142857143,
+      "ci95": [
+        0.5294071156670482,
+        0.8474600394333065
+      ]
+    },
+    "calls": 76
+  }
+}

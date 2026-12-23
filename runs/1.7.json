@@ -1,0 +1,701 @@
+{
+  "meta": {
+    "model": "mlx-community/Qwen3-1.7B-4bit",
+    "revision": "3b1b1768f8f8cf8351c712464f906e86c2b8269e",
+    "data_sha256": "1468a5d17b33c46d34ef78ca3247b861459790e32a6db2323e42c661d211782e",
+    "code_sha256": "98d45d4458abeb0db8924e20bcac8a80adc713171487af30548ae26728fe4dea",
+    "turns": 3,
+    "tokens": 48,
+    "temperature": 0,
+    "started": "2026-12-23T11:46:06.869155+00:00",
+    "backend": "mlx-lm 0.32.2",
+    "thinking": false
+  },
+  "records": [
+    {
+      "id": "2026-11-25",
+      "attempts": [
+        {
+          "raw": "BASICCHARACTER",
+          "seconds": 1.145,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "BASICCHARACTER",
+          "seconds": 0.214,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "LTTT",
+          "seconds": 0.206,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26",
+      "attempts": [
+        {
+          "raw": "ELEPHANTINE",
+          "seconds": 0.195,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "ELEPHANT",
+          "seconds": 0.285,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "ELEPHANTINE",
+          "seconds": 0.22,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27",
+      "attempts": [
+        {
+          "raw": "syrup",
+          "seconds": 0.17,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "syrup",
+          "seconds": 0.209,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "syrup",
+          "seconds": 0.209,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28",
+      "attempts": [
+        {
+          "raw": "Untenable, outnumbered, powerless \u2014 6 letters.",
+          "seconds": 0.276,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "UPTO",
+          "seconds": 0.212,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "UPTO",
+          "seconds": 0.214,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29",
+      "attempts": [
+        {
+          "raw": "FANOUT",
+          "seconds": 0.168,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "FANOUT",
+          "seconds": 0.205,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "NGLG",
+          "seconds": 0.213,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30",
+      "attempts": [
+        {
+          "raw": "Candlestick",
+          "seconds": 0.166,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "LAYER",
+          "seconds": 0.19,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "DROPS",
+          "seconds": 0.208,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01",
+      "attempts": [
+        {
+          "raw": "GHOSTLY",
+          "seconds": 0.171,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "TREASURE",
+          "seconds": 0.202,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "TREASURE",
+          "seconds": 0.219,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02",
+      "attempts": [
+        {
+          "raw": "tremor",
+          "seconds": 0.162,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "tremor",
+          "seconds": 0.202,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "tremor",
+          "seconds": 0.213,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03",
+      "attempts": [
+        {
+          "raw": "Red, orange, yellow, green, indigo, violet",
+          "seconds": 0.34,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Red, orange, yellow, green, indigo, violet \u2014 the red is removed, leaving orange, yellow, green, indigo, violet. The word lengths are 3, 2, 3, 4. The letters",
+          "seconds": 0.834,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "EYE",
+          "seconds": 0.289,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04",
+      "attempts": [
+        {
+          "raw": "Unflustered nurses rearranged ICU for 20 on the table? (7)",
+          "seconds": 0.393,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "CRAZY",
+          "seconds": 0.275,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "CRAZY",
+          "seconds": 0.274,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05",
+      "attempts": [
+        {
+          "raw": "gossip",
+          "seconds": 0.165,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "RACQUET",
+          "seconds": 0.231,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "RTA",
+          "seconds": 0.21,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06",
+      "attempts": [
+        {
+          "raw": "FIVE",
+          "seconds": 0.164,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "FIVE",
+          "seconds": 0.199,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "MYFIVE",
+          "seconds": 0.22,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07",
+      "attempts": [
+        {
+          "raw": "FILM",
+          "seconds": 0.171,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "FILM",
+          "seconds": 0.206,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "FILM",
+          "seconds": 0.214,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08",
+      "attempts": [
+        {
+          "raw": "GARUM",
+          "seconds": 0.166,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "GARUM",
+          "seconds": 0.204,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "GARUM",
+          "seconds": 0.216,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09",
+      "attempts": [
+        {
+          "raw": "GROSS",
+          "seconds": 0.154,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "GROSS",
+          "seconds": 0.19,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "GROSS",
+          "seconds": 0.203,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10",
+      "attempts": [
+        {
+          "raw": "Keyser",
+          "seconds": 0.156,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "FALLEN",
+          "seconds": 0.207,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "FALLEN",
+          "seconds": 0.212,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11",
+      "attempts": [
+        {
+          "raw": "FANFARE",
+          "seconds": 0.182,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "FANFARE",
+          "seconds": 0.221,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "FANFARE",
+          "seconds": 0.224,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12",
+      "attempts": [
+        {
+          "raw": "Villainspread",
+          "seconds": 0.176,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Villainspread",
+          "seconds": 0.212,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Villainspread",
+          "seconds": 0.224,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13",
+      "attempts": [
+        {
+          "raw": "Pink6",
+          "seconds": 0.155,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "PINK6",
+          "seconds": 0.201,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "TIGER",
+          "seconds": 0.213,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14",
+      "attempts": [
+        {
+          "raw": "BROOD",
+          "seconds": 0.166,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "LACK",
+          "seconds": 0.201,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "LACK",
+          "seconds": 0.198,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15",
+      "attempts": [
+        {
+          "raw": "FROG",
+          "seconds": 0.166,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "BROOD",
+          "seconds": 0.202,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "RACE",
+          "seconds": 0.199,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16",
+      "attempts": [
+        {
+          "raw": "EtchAxe",
+          "seconds": 0.179,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "EtchAxe",
+          "seconds": 0.218,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "EtchAxe",
+          "seconds": 0.214,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17",
+      "attempts": [
+        {
+          "raw": "Distraction (9)",
+          "seconds": 0.187,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "DSTRA",
+          "seconds": 0.203,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "DSTRA",
+          "seconds": 0.214,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18",
+      "attempts": [
+        {
+          "raw": "Blushing woman\u2019s engagement jewellery is a distraction (3, 7)",
+          "seconds": 0.312,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "RSTRT",
+          "seconds": 0.213,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "RSTRT",
+          "seconds": 0.215,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19",
+      "attempts": [
+        {
+          "raw": "Jest",
+          "seconds": 0.155,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Jest",
+          "seconds": 0.189,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Jest",
+          "seconds": 0.193,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20",
+      "attempts": [
+        {
+          "raw": "Silverlining",
+          "seconds": 0.164,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Ugliness",
+          "seconds": 0.203,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Ugliness",
+          "seconds": 0.2,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21",
+      "attempts": [
+        {
+          "raw": "EnergeticResearch",
+          "seconds": 0.175,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Energetic",
+          "seconds": 0.205,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "DENSEST",
+          "seconds": 0.215,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22",
+      "attempts": [
+        {
+          "raw": "Greet",
+          "seconds": 0.15,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "GREET",
+          "seconds": 0.199,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "HAYDE",
+          "seconds": 0.211,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "cumulative": [
+      {
+        "count": 0,
+        "total": 28,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.1206433047658398
+        ]
+      },
+      {
+        "count": 0,
+        "total": 28,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.1206433047658398
+        ]
+      },
+      {
+        "count": 0,
+        "total": 28,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.1206433047658398
+        ]
+      }
+    ],
+    "first_length": {
+      "count": 3,
+      "total": 28,
+      "rate": 0.10714285714285714,
+      "ci95": [
+        0.03711836682930105,
+        0.27195851548671596
+      ]
+    },
+    "calls": 84
+  }
+}

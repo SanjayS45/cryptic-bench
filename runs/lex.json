@@ -1,0 +1,670 @@
+{
+  "meta": {
+    "model": "Lexicon",
+    "backend": "rule-based",
+    "turns": 3,
+    "code_sha256": "4df21ea2f6c0225bcd2796e5474464f81b7a3b83486f5226f7369d9341a0af88",
+    "data_sha256": "1468a5d17b33c46d34ef78ca3247b861459790e32a6db2323e42c661d211782e",
+    "dictionaries": {
+      "web2": "be41ad97963bf8dabedd5871d5d691596175269d540956b0f9965a885c2bbab9",
+      "web2a": "9313e251fee3e56204db2b284346d61c3a80ce613d7a077c5674f15f9cb33ab3"
+    }
+  },
+  "records": [
+    {
+      "id": "2026-11-25",
+      "attempts": [
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26",
+      "attempts": [
+        {
+          "raw": "ENTHUSIASTIC",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27",
+      "attempts": [
+        {
+          "raw": "LONGE",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28",
+      "attempts": [
+        {
+          "raw": "ENABLE",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29",
+      "attempts": [
+        {
+          "raw": "COPYMAN",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30",
+      "attempts": [
+        {
+          "raw": "THOB",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01",
+      "attempts": [
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02",
+      "attempts": [
+        {
+          "raw": "WREST",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "OLDER",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "OWNER",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03",
+      "attempts": [
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04",
+      "attempts": [
+        {
+          "raw": "FLUSTER",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05",
+      "attempts": [
+        {
+          "raw": "ANTU",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "RONG",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06",
+      "attempts": [
+        {
+          "raw": "SAVIN",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07",
+      "attempts": [
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08",
+      "attempts": [
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09",
+      "attempts": [
+        {
+          "raw": "SLIGHT",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "BUDGET",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10",
+      "attempts": [
+        {
+          "raw": "STRIKE",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11",
+      "attempts": [
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12",
+      "attempts": [
+        {
+          "raw": "AMPERSAND",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13",
+      "attempts": [
+        {
+          "raw": "SATTLE",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "TASLET",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14",
+      "attempts": [
+        {
+          "raw": "SUE",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "SEW",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "SAW",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15",
+      "attempts": [
+        {
+          "raw": "CEREUS",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "RECUSE",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "RESCUE",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16",
+      "attempts": [
+        {
+          "raw": "ASCARE",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "BUTTER",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17",
+      "attempts": [
+        {
+          "raw": "SLADE",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18",
+      "attempts": [
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19",
+      "attempts": [
+        {
+          "raw": "LAI",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "ERS",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20",
+      "attempts": [
+        {
+          "raw": "SLIVER",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21",
+      "attempts": [
+        {
+          "raw": "PERPLEX",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22",
+      "attempts": [
+        {
+          "raw": "THONE",
+          "seconds": 0.0,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "",
+          "seconds": 0.0,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "cumulative": [
+      {
+        "count": 2,
+        "total": 28,
+        "rate": 0.07142857142857142,
+        "ci95": [
+          0.019812064115306345,
+          0.22645362568398494
+        ]
+      },
+      {
+        "count": 3,
+        "total": 28,
+        "rate": 0.10714285714285714,
+        "ci95": [
+          0.03711836682930105,
+          0.27195851548671596
+        ]
+      },
+      {
+        "count": 6,
+        "total": 28,
+        "rate": 0.21428571428571427,
+        "ci95": [
+          0.10212460332898088,
+          0.39538585653721325
+        ]
+      }
+    ],
+    "first_length": {
+      "count": 21,
+      "total": 28,
+      "rate": 0.75,
+      "ci95": [
+        0.5664432968100157,
+        0.8732350508070644
+      ]
+    },
+    "calls": 79
+  }
+}

@@ -1,0 +1,695 @@
+{
+  "meta": {
+    "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "data_sha256": "1468a5d17b33c46d34ef78ca3247b861459790e32a6db2323e42c661d211782e",
+    "code_sha256": "98d45d4458abeb0db8924e20bcac8a80adc713171487af30548ae26728fe4dea",
+    "turns": 3,
+    "tokens": 48,
+    "temperature": 0,
+    "started": "2026-12-23T11:48:33.170800+00:00",
+    "backend": "mlx-lm 0.32.2",
+    "thinking": false
+  },
+  "records": [
+    {
+      "id": "2026-11-25",
+      "attempts": [
+        {
+          "raw": "found base",
+          "seconds": 0.615,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Lay down base",
+          "seconds": 0.522,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Lay down base",
+          "seconds": 0.514,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-26",
+      "attempts": [
+        {
+          "raw": "I can't use this  \n(12)",
+          "seconds": 0.576,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "I am interested in solving this cryptic crossword clue. The clue is: \"Unfortunately, I can\u2019t use this. (12)\" and we are told that the known letters are E___________ \u2014 meaning the word starts with E and",
+          "seconds": 1.661,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "EVERTHEOREC",
+          "seconds": 0.766,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-27",
+      "attempts": [
+        {
+          "raw": "PASTA",
+          "seconds": 0.411,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "PANIC",
+          "seconds": 0.524,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "PANCA",
+          "seconds": 0.488,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-28",
+      "attempts": [
+        {
+          "raw": "in vain",
+          "seconds": 0.328,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "Undefeated",
+          "seconds": 0.461,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "UNWILLING",
+          "seconds": 0.487,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29",
+      "attempts": [
+        {
+          "raw": "scoff at",
+          "seconds": 0.387,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "troll it  \n",
+          "seconds": 0.505,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "nay say  \n",
+          "seconds": 0.504,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30",
+      "attempts": [
+        {
+          "raw": "CANDLE  \nBURNED  \nAT  \nBOTH  \nENDS  \nWORKED  \nINTO  \nTHE  \nGROUND  \n(4)  \nAnswer: CAND  \nBut the clue says (4) so likely a 4-letter word",
+          "seconds": 1.594,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "LINED",
+          "seconds": 0.65,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "LINED",
+          "seconds": 0.641,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01",
+      "attempts": [
+        {
+          "raw": "Terminal heist baggage handler stealing notorious big artwork  \nAnswer: AIRPORT LIFT  \nWait \u2014 let's reconsider the clue:  \n\"Baggage handler from airport terminal heist stealing notorious, big artwork?\" (9)  \n\nBreak it down",
+          "seconds": 1.568,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "AIRPORT LIFT",
+          "seconds": 0.702,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "LIFTING TAT",
+          "seconds": 0.769,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02",
+      "attempts": [
+        {
+          "raw": "SANDS",
+          "seconds": 0.376,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "OLD WRESTLER NEEDING EYEGlasses RELUCTANTLY FACES TITLEHOLDER  \nClue: (5)  \nKnown letters: O____  \n\nBreakdown:  \n\"Old wrestler\" \u2014 could be a name or a word",
+          "seconds": 1.681,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "OILS R",
+          "seconds": 0.701,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03",
+      "attempts": [
+        {
+          "raw": "ROY G BIV",
+          "seconds": 0.485,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "O R A N G E",
+          "seconds": 0.568,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "ROYGBIV  \nO R A N G E  \nO R A N G E  \nO R A N G E  \nO R A N G E  \nO R A N G E  \nO R A N G E  \nO R",
+          "seconds": 1.792,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04",
+      "attempts": [
+        {
+          "raw": "Calmly seated",
+          "seconds": 0.404,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Calmly seated",
+          "seconds": 0.509,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Calmly seated",
+          "seconds": 0.511,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05",
+      "attempts": [
+        {
+          "raw": "DARLINGTON",
+          "seconds": 0.382,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "REBEL",
+          "seconds": 0.434,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "RENT",
+          "seconds": 0.434,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06",
+      "attempts": [
+        {
+          "raw": "I dipped into my savings? (5)  \nAnswer: I drew from my savings  \nBut that's 10 letters. Let's reconsider.  \n\nClue: \"I dipped into my savings?\" (5)  \n\" dipped into",
+          "seconds": 1.564,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "I spent from my savings",
+          "seconds": 0.638,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "MAYBE",
+          "seconds": 0.666,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07",
+      "attempts": [
+        {
+          "raw": "JAWS 6",
+          "seconds": 0.383,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "JAWS6",
+          "seconds": 0.464,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "JAWS6",
+          "seconds": 0.462,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08",
+      "attempts": [
+        {
+          "raw": "What's left of Stonehenge is the remnants or remains  \nAncient ruins include remnants  \nAnswer: REMAINS  \nBut the clue says \"Ancient ruins include what\u2019s left of Stonehenge\" \u2014 that's a definition  \n\"",
+          "seconds": 1.58,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "REMAINS",
+          "seconds": 0.674,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "HISTORIC RESIDUE",
+          "seconds": 0.775,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09",
+      "attempts": [
+        {
+          "raw": "AFTERWARD",
+          "seconds": 0.38,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "BUDGETED",
+          "seconds": 0.507,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "BUDGET",
+          "seconds": 0.47,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-10",
+      "attempts": [
+        {
+          "raw": "MANNING",
+          "seconds": 0.357,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "FRAZER",
+          "seconds": 0.5,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "FRAZER",
+          "seconds": 0.497,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11",
+      "attempts": [
+        {
+          "raw": "podcast flip  \nswap seasons  \nseason to season  \nflip from season to season  \npodcast flip  \nflip from season to season on a podcast  \nanswer: podcast flip  \nbut must be 10 letters  \nflip from season to season",
+          "seconds": 1.575,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "SPOOKY SEASON",
+          "seconds": 0.759,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "SPOOKY SEASON",
+          "seconds": 0.76,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12",
+      "attempts": [
+        {
+          "raw": "SHEERLYOUTRAGEOUS",
+          "seconds": 0.509,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "AFTERMATH",
+          "seconds": 0.499,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "AFTERMAD",
+          "seconds": 0.489,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13",
+      "attempts": [
+        {
+          "raw": "Label catches Pink deleting her latest recording (6)  \nAnswer: LATELY  \n(Explanation: \"Label\" is a container word, \"catches\" suggests a verb meaning \"takes\" or \"captures\", \"Pink\" is a",
+          "seconds": 1.582,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "LATELY",
+          "seconds": 0.578,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "TAKESG",
+          "seconds": 0.595,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14",
+      "attempts": [
+        {
+          "raw": "Wet",
+          "seconds": 0.344,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "Saw",
+          "seconds": 0.45,
+          "length_ok": true,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15",
+      "attempts": [
+        {
+          "raw": "Safe  \n",
+          "seconds": 0.341,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Rustic  \n",
+          "seconds": 0.496,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "Rustic  \nSafe  \nRustic",
+          "seconds": 0.65,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16",
+      "attempts": [
+        {
+          "raw": "dagger  \n",
+          "seconds": 0.362,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "BROADS",
+          "seconds": 0.46,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "BROAD",
+          "seconds": 0.455,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17",
+      "attempts": [
+        {
+          "raw": "SPOILS",
+          "seconds": 0.424,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "DRAINING",
+          "seconds": 0.479,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "DODGY",
+          "seconds": 0.478,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18",
+      "attempts": [
+        {
+          "raw": "rose engagement  \n",
+          "seconds": 0.371,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "rose engagement ring is a distraction  \nR E D   R I N G  \nRed ring is a distraction  \nBlushing woman\u2019s engagement jewellery is a distraction  \nAnswer: REDRING  \nBut must be (3,7)  \nBlushing",
+          "seconds": 1.822,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "REDRING",
+          "seconds": 0.652,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19",
+      "attempts": [
+        {
+          "raw": "Spine  \n",
+          "seconds": 0.375,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Ewww",
+          "seconds": 0.438,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "Eww",
+          "seconds": 0.679,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20",
+      "attempts": [
+        {
+          "raw": "AUREOL  \n",
+          "seconds": 0.836,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "AUREOL",
+          "seconds": 0.889,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "AUREOL",
+          "seconds": 0.898,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21",
+      "attempts": [
+        {
+          "raw": "STumped by a lack of clarity in physics (7)  \nAnswer: STUMPED",
+          "seconds": 1.817,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "SCEPTRE",
+          "seconds": 0.944,
+          "length_ok": true,
+          "correct": false
+        },
+        {
+          "raw": "SCEPTRE",
+          "seconds": 1.072,
+          "length_ok": true,
+          "correct": false
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22",
+      "attempts": [
+        {
+          "raw": "Westside  \n",
+          "seconds": 0.687,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "HOTDOG",
+          "seconds": 0.883,
+          "length_ok": false,
+          "correct": false
+        },
+        {
+          "raw": "HOTDOG",
+          "seconds": 0.902,
+          "length_ok": false,
+          "correct": false
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "cumulative": [
+      {
+        "count": 0,
+        "total": 28,
+        "rate": 0.0,
+        "ci95": [
+          0,
+          0.1206433047658398
+        ]
+      },
+      {
+        "count": 1,
+        "total": 28,
+        "rate": 0.03571428571428571,
+        "ci95": [
+          0.006332519849038004,
+          0.17712197743352753
+        ]
+      },
+      {
+        "count": 1,
+        "total": 28,
+        "rate": 0.03571428571428571,
+        "ci95": [
+          0.006332519849038004,
+          0.17712197743352753
+        ]
+      }
+    ],
+    "first_length": {
+      "count": 7,
+      "total": 28,
+      "rate": 0.25,
+      "ci95": [
+        0.1267649491929356,
+        0.4335567031899844
+      ]
+    },
+    "calls": 83
+  }
+}
