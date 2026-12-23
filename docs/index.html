@@ -10,7 +10,11 @@
 <article class="demo"><div class="spread label"><span>WORDPLAY LAB &nbsp; / &nbsp; ANAGRAM</span><button id="replay">↻ Replay</button></div>
 <h2 id="example"></h2><div id="weave"></div><div class="spread"><span id="explain"></span><button id="next">Next clue →</button></div></article></section>
 <section id="results"><div class="spread wrap"><h2>The scorecard</h2><div class="toggle"><button id="first" aria-pressed="true">First guess</button><button id="last" aria-pressed="false">With hints</button></div></div>
-<p id="caption"></p><div class="table"><div class="row label"><span>SOLVER</span><span>28 DAILY CLUES &nbsp; / &nbsp; NOV 25 – DEC 22</span><span>SOLVED</span></div><div id="scores"></div></div>
+<p id="caption"></p>
+<details class="about"><summary>What are Lexicon and 4B + Lexicon?</summary>
+<p><strong>Lexicon</strong> is a rule-based solver built for this benchmark. It uses the macOS dictionaries web2 and web2a to find anagrams, hidden words, and sequences of first or last letters. It submits the first unused candidate that fits the revealed letters. If none fit, it leaves the answer blank.</p>
+<p><strong>4B + Lexicon</strong> gives those candidates to Qwen3, a language model with about four billion parameters. The model can choose among them or suggest another answer. If the shortlist is empty, the model works from the clue and any hints alone.</p>
+<p>On December 15, the dictionary solver tried CEREUS, then RECUSE, then RESCUE. The hybrid picked RESCUE immediately. Both solved the same six puzzles with hints across the full trial.</p></details><div class="table"><div class="row label"><span>SOLVER</span><span>28 DAILY CLUES &nbsp; / &nbsp; NOV 25 – DEC 22</span><span>SOLVED</span></div><div id="scores"></div></div>
 <div class="legend"><span>■ Exact match</span><span>■ Right length, wrong answer</span><span>■ Other miss or blank</span></div>
 <div id="detail"><div class="spread wrap"><div><div id="which" class="label"></div><h3 id="date"></h3></div><div class="arrows"><button id="prevDay" aria-label="Previous clue">←</button><button id="nextDay" aria-label="Next clue">→</button></div></div>
 <div id="guesses"></div><div class="spread wrap"><span id="gold"></span><a id="source" target="_blank" rel="noopener">View clue at Crypticle ↗</a></div></div></section>
